@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Restaurante NH - Experiência culinária elegante com cardápio digital interativo">
+    <meta name="keywords" content="restaurante, cardápio digital, gastronomia, NH">
+    <title>Restaurante WS - Gastronomia Elegante e Moderna</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- HEADER E NAVEGAÇÃO -->
+    <header class="header">
+        <div class="navbar-container">
+            <div class="logo" aria-label="Restaurante WS">
+                <h1 style="text-align: center";>WS</h1>
+                <span class="logo-subtitle">Restaurante</span>
+            </div>
+
+            <!-- Botão hambúrguer (apenas visível em telas pequenas) -->
+            <button class="menu-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Abrir menu">
+                <span class="hamburger">☰</span>
+            </button>
+
+            <nav class="navbar" role="navigation" aria-label="Menu principal">
+                <ul id="primary-navigation" class="nav-menu">
+                    <li><a href="#inicio" class="nav-link">Início</a></li>
+                    <li><a href="#cardapio" class="nav-link">Cardápio</a></li>
+                    <li><a href="#sobre" class="nav-link">Sobre-nós</a></li>
+                    <li><a href="#contato" class="nav-link">Contato</a></li>
+                    <li><a href="#localizacao" class="nav-link">Localização</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION / BANNER PRINCIPAL -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title">Restaurante WS</h2>
+            <p class="hero-subtitle">Experiência Gastronômica Elegante e Refinada</p>
+            <p class="hero-slogan">Onde cada prato conta uma história de sabor e sofisticação</p>
+            <a href="#cardapio" class="cta-button">Explorar Cardápio</a>
+        </div>
+    </section>
+
+    <!-- CARDÁPIO DIGITAL -->
+    <section id="cardapio" class="menu">
+        <div class="container">
+            <h2 class="section-title">Cardápio Digital</h2>
+
+            <!-- CATEGORIA: ENTRADAS -->
+            <div class="menu-category">
+                <h3 class="category-title">Pratos de Entradas</h3>
+                <div class="menu-items">
+                    <article class="menu-item">
+                        <div class="item-image">
+                            <img src="caudo.jfif" alt="caudo-de-peixe">
+                        </div>
+                        <div class="item-content">
+                            <h4 class="item-name">Caudo de Peixe</h4>
+                            <p class="item-description">Caudo quentinho feito na hora </p>
+                            <div class="item-footer">
+                                <span class="item-price">7000kz </span>
+                                <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Caudo%20de%20Peixe"
+                                    class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-item">
+                        <div class="item-image">
+                            <img src="sopa.jfif" alt="sopa de feijao ">
+                        </div>
+                        <div class="item-content">
+                            <h4 class="item-name">Sopa de Feijão</h4>
+                            <p class="item-description">Pão tostado com tomate fresco, alho, com feijão catarina.</p>
+                            <div class="item-footer">
+                                <span class="item-price">8500kz </span>
+                                <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Sopa%20de%20Feijão"
+                                    class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-item">
+                        <div class="item-image">
+                            <img src="salada.jfif" alt="salada fria">
+                        </div>
+                        <div class="item-content">
+                            <h4 class="item-name">Salada Fria</h4>
+                            <p class="item-description">Mix de folhas verde, tomate, pepino e azeite de oliva</p>
+                            <div class="item-footer">
+                                <span class="item-price">5000kz </span>
+                                <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Salada%20Fria"
+                                    class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <!-- CATEGORIA: PRATOS PRINCIPAIS -->
+            <div class="menu-category">
+                <h3 class="category-title">Pratos Principais</h3>
+                <div class="menu-items">
+                    <article class="menu-item">
+                        <div class="item-image">
+                            <img src="transferir (7).jfif" alt="massa com carne">
+                        </div>
+                        <div class="item-content">
+                            <h4 class="item-name">Macarrão com carne</h4>
+                            <p class="item-description">Massa macarrão com carme de vaca combinação de temperos, com
+                                acompanhamentos.</p>
+                            <div class="item-footer">
+                                <span class="item-price">8.000kz </span>
+                                <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Tabua%20Mista"
+                                    class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-item">
+                        <div class="item-image">
+                            <img src="wagyu.jfif" alt="wagyu">
+                        </div>
+                        <div class="item-content">
+                            <h4 class="item-name">Wagyu</h4>
+                            <p class="item-description">Carne de wagyu de alta qualidade, grelhada na perfeição com
+                                temperos especiais</p>
+                            <div class="item-footer">
+                                <span class="item-price">19.999kz </span>
+                                <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Wagyu"
+                                    class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-item">
+                        <div class="item-image">
+                            <img src="massa.jfif" alt="Massa babada">
+                        </div>
+                        <div class="item-content">
+                            <h4 class="item-name">Massa Babada</h4>
+                            <p class="item-description">Massa preparada com ingredientes selecionados e temperos
+                                especiais</p>
+                            <div class="item-footer">
+                                <span class="item-price">5.000kz</span>
+                                <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Massa%20Babada"
+                                    class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="menu-item">
+                        <div class="item-image">
+                            <img src="Bitoque.jfif" alt="Bitoque de vaca">
+                        </div>
+                        <div class="item-content">
+                            <h4 class="item-name">Bitoque de Vaca</h4>
+                            <p class="item-description">Bitoque de vaca suculento, cozido lentamente com temperos
+                                especiais, acompanhado de batata doce e molho barbecue caseiro</p>
+                            <div class="item-footer">
+                                <span class="item-price">8.250kz</span>
+                                <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Bitoque%20de%20Vaca"
+                                    class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="highlight-card">
+                        <div class="highlight-image">
+                            <img src="funje.jfif" alt="funge com carne">
+                        </div>
+                        <div class="highlight-content">
+                            <h4 class="highlight-name">Funge com Carne</h4>
+                            <p class="highlight-description">Funge preparado com carne de qualidade, com kizaca e
+                                feijão, temperada com especiarias locais</p>
+                            <span class="price">8.000kz </span>
+                            <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Funge%20com%20Carne"
+                                class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="highlight-card">
+                        <div class="highlight-image">
+                            <img src="Arroz de Pato com Linguiça Portuguesa e Peito de Pato - 4Kg.jfif"
+                                alt="arroz_de_pato">
+                        </div>
+                        <div class="highlight-content">
+                            <h4>Arroz de pato</h4>
+                            <p>Arroz de pato preparado com ingredientes frescos e especiarias locais</p>
+                            <span class="price">6.000kz </span>
+                            <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Mufete%20de%20Peixe"
+                                class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="highlight-card">
+                        <div class="highlight-image">
+                            <img src="cozido.jfif" alt="cozido">
+                        </div>
+                        <div class="highlight-content">
+                            <h4>Cozido</h4>
+                            <p>Cozido saboroso da banda preparado com ingredientes frescos e especiarias locais de
+                                Angola</p>
+                            <span class="price">7.999kz </span>
+                            <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Mufete%20de%20Peixe"
+                                class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="highlight-card">
+                        <div class="highlight-image">
+                            <img src="arroz.jfif" alt="Bife">
+                        </div>
+                        <div class="highlight-content">
+                            <h4>Arroz com Bife</h4>
+                            <p>Arroz com bife e feijão preto saboroso da banda preparado com ingredientes frescos e
+                                especiarias locais de
+                                Angola</p>
+                            <span class="price">7.999kz </span>
+                            <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Mufete%20de%20Peixe"
+                                class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="highlight-card">
+                        <div class="highlight-image">
+                            <img src="Food.jfif" alt="Feijoada">
+                        </div>
+                        <div class="highlight-content">
+                            <h4>Feijoada de cispe</h4>
+                            <p>Feijoada de cispe com arroz saboroso da banda preparado com ingredientes frescos e
+                                especiarias locais de
+                                Angola</p>
+                            <span class="price">10.000kz </span>
+                            <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Mufete%20de%20Peixe"
+                                class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="highlight-card">
+                        <div class="highlight-image">
+                            <img src="Cassoulet com alecrim - Guia da Cozinha.jfif" alt="Cachupa">
+                        </div>
+                        <div class="highlight-content">
+                            <h4>Cachupa de chouriço</h4>
+                            <p>Cachupa de chouriço saboroso da banda preparado com ingredientes frescos e especiarias
+                                locais de
+                                Angola</p>
+                            <span class="price">7.000kz </span>
+                            <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Mufete%20de%20Peixe"
+                                class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="highlight-card">
+                        <div class="highlight-image">
+                            <img src="Repas congolais.jfif" alt="sakamadesso">
+                        </div>
+                        <div class="highlight-content">
+                            <h4>Arroz com Saka-madeço</h4>
+                            <p>Feijão com folha de mandioca saboroso da banda preparado com ingredientes frescos e
+                                especiarias locais de
+                                Angola</p>
+                            <span class="price">8.999kz </span>
+                            <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Mufete%20de%20Peixe"
+                                class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                        </div>
+                    </article>
+
+                    <article class="highlight-card">
+                        <div class="highlight-image">
+                            <img src="TastyLara’s Recipe Haven _ Arroz de Marisco 🍤🍚 _ Facebook _ Dinner recipes, Restaurant recipes, Seafood dinner.jfif"
+                                alt="marisco">
+                        </div>
+                        <div class="highlight-content">
+                            <h4>Arroz de marisco</h4>
+                            <p>Arroz de marisco feito com especiárias do mar e temperos ítalianos e saboroso
+                            </p>
+                            <span class="price">8.999kz </span>
+                            <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Mufete%20de%20Peixe"
+                                class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- CATEGORIA: SOBREMENSAS -->
+                <div class="menu-category">
+                    <h3 class="category-title">Sobre-mesas</h3>
+                    <div class="menu-items">
+                        <article class="menu-item">
+                            <div class="item-image">
+                                <img src="🤔🤔🤔I must try this.jfif" alt="Yogurt">
+                            </div>
+                            <div class="item-content">
+                                <h4 class="item-name">Yogurt Caseiro</h4>
+                                <p class="item-description">Combinação de receitas familiares.</p>
+                                <div class="item-footer">
+                                    <span class="item-price">6.999kz </span>
+                                    <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Tabua%20Mista"
+                                        class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="item-image">
+                                <img src="Mousse de Maracujá com a Fruta - Receita Toda Hora.jfif"
+                                    alt="mousse_de_maracuja">
+                            </div>
+                            <div class="item-content">
+                                <h4 class="item-name">Mousse de Maracúja</h4>
+                                <p class="item-description">Combinação de receitas profissionais.</p>
+                                <div class="item-footer">
+                                    <span class="item-price">3.599kz </span>
+                                    <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Tabua%20Mista"
+                                        class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="item-image">
+                                <img src="transferir (6).jfif" alt="gelado">
+                            </div>
+                            <div class="item-content">
+                                <h4 class="item-name">Gelado de manga</h4>
+                                <p class="item-description">Gelado de manga e creme combinação de receitas
+                                    profissionais.</p>
+                                <div class="item-footer">
+                                    <span class="item-price">2.999kz </span>
+                                    <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Tabua%20Mista"
+                                        class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="item-image">
+                                <img src="$30.jfif" alt="Bolachas">
+                            </div>
+                            <div class="item-content">
+                                <h4 class="item-name">Bolachas</h4>
+                                <p class="item-description">Combinação de receitas familiares.</p>
+                                <div class="item-footer">
+                                    <span class="item-price">1.999kz </span>
+                                    <a href=" https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Tabua%20Mista"
+                                        class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="item-image">
+                                <img src="Pudim de leite condensado simples  feito na boca do fogão.jfif" alt="Pudim">
+                            </div>
+                            <div class="item-content">
+                                <h4 class="item-name">Pudim</h4>
+                                <p class="item-description">Combinação de receitas familiares.</p>
+                                <div class="item-footer">
+                                    <span class="item-price">2.999kz </span>
+                                    <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Tabua%20Mista"
+                                        class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="item-image">
+                                <img src="Strawberry __ milkshake.jfif" alt="gelado">
+                            </div>
+                            <div class="item-content">
+                                <h4 class="item-name">Gelado de morango</h4>
+                                <p class="item-description">Gelado de morango e creme de leite combinação de receitas
+                                    profissionais.</p>
+                                <div class="item-footer">
+                                    <span class="item-price">2.999kz </span>
+                                    <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Tabua%20Mista"
+                                        class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="item-image">
+                                <img src="transferir (13).jfif" alt="gelado">
+                            </div>
+                            <div class="item-content">
+                                <h4 class="item-name">Gelado saboroso</h4>
+                                <p class="item-description">Gelado de várias frutas e creme de leite combinação de
+                                    receitas profissionais.</p>
+                                <div class="item-footer">
+                                    <span class="item-price">2.999kz </span>
+                                    <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Tabua%20Mista"
+                                        class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="item-image">
+                                <img src="salada (2).jfif" alt="salada_de_fruta">
+                            </div>
+                            <div class="item-content">
+                                <h4 class="item-name">Salada de frutas</h4>
+                                <p class="item-description">Salada de várias frutas combinação de receitas familiares e
+                                    profissionais.</p>
+                                <div class="item-footer">
+                                    <span class="item-price">6.999kz </span>
+                                    <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Tabua%20Mista"
+                                        class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="item-image">
+                                <img src="Arroz doce com leite condensado _ VortexMag.jfif" alt="arroz_doce">
+                            </div>
+                            <div class="item-content">
+                                <h4 class="item-name">Arroz doce</h4>
+                                <p class="item-description">Arroz doce feito com leite canela opcional combinação de
+                                    receitas familiares e profissionais.</p>
+                                <div class="item-footer">
+                                    <span class="item-price">4.999kz </span>
+                                    <a href="https://wa.me/244945213998?text=Gostaria%20de%20pedir%20Tabua%20Mista"
+                                        class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="item-image">
+                                <img src="transferir (14).jfif" alt="Bolinhos">
+                            </div>
+                            <div class="item-content">
+                                <h4 class="item-name">Bolinhos de cocô e leite
+                                </h4>
+                                <p class="item-description">Bolinhos de cocô e leite prepara com amor e sabor</p>
+                                <div class="item-footer">
+                                    <span class="item-price"> 2.999kz</span>
+                                    <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                        class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="item-image">
+                                <img src="Besitos de Coco_ Venezuelan Coconut Kisses.jfif" alt="Doce">
+                            </div>
+                            <div class="item-content">
+                                <h4 class="item-name">Doce de cocô
+                                </h4>
+                                <p class="item-description">Doce de cocô prepara com amor e sabor</p>
+                                <div class="item-footer">
+                                    <span class="item-price"> 999kz</span>
+                                    <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                        class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                </div>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="item-image">
+                                <img src="Red Velvet Strawberry Cheesecake.jfif" alt="Doce">
+                            </div>
+                            <div class="item-content">
+                                <h4 class="item-name">Bolo de morango
+                                </h4>
+                                <p class="item-description">Bolo de morango e creme de leite, prepara com amor e sabor
+                                </p>
+                                <div class="item-footer">
+                                    <span class="item-price"> 4.999kz</span>
+                                    <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                        class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- CATEGORIA: BEBIDAS -->
+                    <div class="menu-category">
+                        <h3 class="category-title">Bebidas</h3>
+                        <div class="menu-items">
+                            <article class="menu-item">
+                                <div class="item-image">
+                                    <img src="Agua Mineral Pura.jfif" alt="Agua">
+                                </div>
+                                <div class="item-content">
+                                    <h4 class="item-name">Água Pura</h4>
+                                    <p class="item-description">Água Mineral Pura a melhor qualidade, perfeita para
+                                        acompanhar-te em dias quentes</p>
+                                    <div class="item-footer">
+                                        <span class="item-price"> 899kz</span>
+                                        <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                            class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="menu-item">
+                                <div class="item-image">
+                                    <img src="Suco de Laranja.jfif" alt="Suco de laranja">
+                                </div>
+                                <div class="item-content">
+                                    <h4 class="item-name">Suco de Laranja</h4>
+                                    <p class="item-description">Suco de laranja qualidade, perfeita para acompanhar-te
+                                        em
+                                        dias quentes</p>
+                                    <div class="item-footer">
+                                        <span class="item-price"> 1.999kz</span>
+                                        <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                            class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="menu-item">
+                                <div class="item-image">
+                                    <img src="Sumol Laranja.jfif" alt="Sumol">
+                                </div>
+                                <div class="item-content">
+                                    <h4 class="item-name">Sumol</h4>
+                                    <p class="item-description">Sumol de laranja a qualidade que refresca os teus dias
+                                        quentes</p>
+                                    <div class="item-footer">
+                                        <span class="item-price"> 999kz</span>
+                                        <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                            class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="menu-item">
+                                <div class="item-image">
+                                    <img src="transferir (10).jfif" alt="Gasosa">
+                                </div>
+                                <div class="item-content">
+                                    <h4 class="item-name">Café</h4>
+                                    <p class="item-description">Café da banda qualidade, perfeita para acompanhar-te em
+                                        dias frios
+                                    </p>
+                                    <div class="item-footer">
+                                        <span class="item-price">599kz</span>
+                                        <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                            class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="menu-item">
+                                <div class="item-image">
+                                    <img src="transferir (15).jfif" alt="gasosa">
+                                </div>
+                                <div class="item-content">
+                                    <h4 class="item-name">Refrigerante</h4>
+                                    <p class="item-description">Refrigerantes de qualidade.</p>
+                                    <div class="item-footer">
+                                        <span class="item-price"> 999kz</span>
+                                        <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                            class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="menu-item">
+                                <div class="item-image">
+                                    <img src="Discover Artisan Teas and Unique Hampers! 🍵🎁.jfif" alt="cha">
+                                </div>
+                                <div class="item-content">
+                                    <h4 class="item-name">Chá</h4>
+                                    <p class="item-description">Chá de qualidade.</p>
+                                    <div class="item-footer">
+                                        <span class="item-price"> 499kz</span>
+                                        <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                            class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="menu-item">
+                                <div class="item-image">
+                                    <img src="transferir (11).jfif" alt="cafe_com_leite">
+                                </div>
+                                <div class="item-content">
+                                    <h4 class="item-name">Café com leite</h4>
+                                    <p class="item-description">Café com leite de qualidade.</p>
+                                    <div class="item-footer">
+                                        <span class="item-price"> 599kz</span>
+                                        <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                            class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="menu-item">
+                                <div class="item-image">
+                                    <img src="Margarita sans alcool.jfif" alt="Cocktail">
+                                </div>
+                                <div class="item-content">
+                                    <h4 class="item-name">Suco de limão</h4>
+                                    <p class="item-description">Suco de limão 100% natural feitp com igridientes
+                                        nacionais de qualidade.
+                                    </p>
+                                    <div class="item-footer">
+                                        <span class="item-price"> 499kz</span>
+                                        <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                            class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="menu-item">
+                                <div class="item-image">
+                                    <img src="Les cocktails sans alcool qui impressionnent vos invités (et plaisent aux enfants).jfif"
+                                        alt="cocktail">
+                                </div>
+                                <div class="item-content">
+                                    <h4 class="item-name">Cocktail</h4>
+                                    <p class="item-description">Cocktail sem álcool 100% natural feitp com igridientes
+                                        nacionais de
+                                        qualidade.</p>
+                                    <div class="item-footer">
+                                        <span class="item-price"> 2.999kz</span>
+                                        <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                            class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- CATEGORIA: FAST-FOOD -->
+                    <div class="menu-category">
+                        <h3 class="category-title">Fast-food</h3>
+                        <div class="menu-items">
+                            <article class="menu-item">
+                                <div class="item-image">
+                                    <img src="Ultimate Double Cheese Pizza Pull 🧀 _ Extra Cheesy, Melted Perfection_.jfif"
+                                        alt="PIZZA">
+                                </div>
+                                <div class="item-content">
+                                    <h4 class="item-name">Pizza de carne moida</h4>
+                                    <p class="item-description">Pizza de carne moida e queijo, prepara com amor e sabor
+                                    </p>
+                                    <div class="item-footer">
+                                        <span class="item-price"> 10.999kz</span>
+                                        <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                            class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="menu-item">
+                                <div class="item-image">
+                                    <img src="transferir (12).jfif" alt="lazanha">
+                                </div>
+                                <div class="item-content">
+                                    <h4 class="item-name">Lazanha</h4>
+                                    <p class="item-description">Lazanha de carne de vaca e queijo, prepara com amor e
+                                        sabor</p>
+                                    <div class="item-footer">
+                                        <span class="item-price"> 4.999kz</span>
+                                        <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                            class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="menu-item">
+                                <div class="item-image">
+                                    <img src="Tastye Recipes.jfif" alt="frango">
+                                </div>
+                                <div class="item-content">
+                                    <h4 class="item-name">Frango panado</h4>
+                                    <p class="item-description">Frango panado com igridientes da casa, prepara com amor
+                                        e sabor</p>
+                                    <div class="item-footer">
+                                        <span class="item-price"> 4.999kz</span>
+                                        <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                            class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="menu-item">
+                                <div class="item-image">
+                                    <img src="Recette de hamburger et de frites Double Smash paresseux 🍔🍟 Ingrédients _ Pour les hamburgers Double Smash _ 1 lb de bœuf haché (mélange 80_20 recommandé) 🍖 Sel et poivre, au goût 🧂 4 tranches de fromage (am.jfif"
+                                        alt="Burguer">
+                                </div>
+                                <div class="item-content">
+                                    <h4 class="item-name">Hambúrguer com batatas</h4>
+                                    <p class="item-description">Hambúrguer com batatas fritas (composto) prepara com
+                                        amor e sabor</p>
+                                    <div class="item-footer">
+                                        <span class="item-price"> 5.999kz</span>
+                                        <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                            class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="menu-item">
+                                <div class="item-image">
+                                    <img src="Cachorro quente vegano.jfif" alt="cachorro">
+                                </div>
+                                <div class="item-content">
+                                    <h4 class="item-name">Cachorro quente</h4>
+                                    <p class="item-description">Cachorro quente com batatas quentinho, prepara com amor
+                                        e sabor</p>
+                                    <div class="item-footer">
+                                        <span class="item-price"> 4.999kz</span>
+                                        <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                            class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="menu-item">
+                                <div class="item-image">
+                                    <img src="afiyet olsun 😋😋.jfif" alt="Faita">
+                                </div>
+                                <div class="item-content">
+                                    <h4 class="item-name">Faíta de carne</h4>
+                                    <p class="item-description">Faíta de carne de vaca e queijo, prepara com amor e
+                                        sabor</p>
+                                    <div class="item-footer">
+                                        <span class="item-price"> 5.999kz</span>
+                                        <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                            class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="menu-item">
+                                <div class="item-image">
+                                    <img src="faita de frango.jfif" alt="Faíta de frango">
+                                </div>
+                                <div class="item-content">
+                                    <h4 class="item-name">Faíta de frango</h4>
+                                    <p class="item-description">Faíta de frango e queijo, prepara com amor e
+                                        sabor</p>
+                                    <div class="item-footer">
+                                        <span class="item-price"> 5.999kz</span>
+                                        <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                            class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="menu-item">
+                                <div class="item-image">
+                                    <img src="tabua.jfif" alt="Tabúa">
+                                </div>
+                                <div class="item-content">
+                                    <h4 class="item-name">Tabúa Mista</h4>
+                                    <p class="item-description">Tabúa mista, junção de vários sabores e experiências,
+                                        prepara com amor e
+                                        sabor</p>
+                                    <div class="item-footer">
+                                        <span class="item-price"> 17.999kz</span>
+                                        <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                            class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="menu-item">
+                                <div class="item-image">
+                                    <img src="transferir (8).jfif" alt="Pincho">
+                                </div>
+                                <div class="item-content">
+                                    <h4 class="item-name">Pincho</h4>
+                                    <p class="item-description">Pincho de carne de vaca receita da Telma do pincho,
+                                        prepara com amor e
+                                        sabor</p>
+                                    <div class="item-footer">
+                                        <span class="item-price"> 1.999kz</span>
+                                        <a href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir%20Cerveja%20Nocal"
+                                            class="btn-order" target="_blank">Pedir via WhatsApp</a>
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+
+                    <!-- SEÇÃO SOBRE-NÓS -->
+                    <section id="sobre" class="about">
+                        <div class="container">
+                            <div class="about-content">
+                                <div class="about-text">
+                                    <h2 class="section-title">Sobre-nós</h2>
+                                    <p>O Restaurante WS é fruto de uma paixão por gastronomia refinada e excelência no
+                                        atendimento.
+                                        Fundado em 2024, nossa missão é oferecer experiências gastronômicas
+                                        inesquecíveis, onde cada
+                                        prato é preparado com dedicação e ingredientes de primeira qualidade.</p>
+                                    <p>Nossa equipe de chefs experientes combina técnicas culinárias tradicionais com
+                                        inovação moderna,
+                                        criando pratos que impressionam o paladar e encantam os sentidos. Acreditamos
+                                        que comer bem é
+                                        mais que uma necessidade, é uma celebração da vida.</p>
+                                    <p>Somos comprometidos com a sustentabilidade, utilizando ingredientes locais e
+                                        fornecedores
+                                        confiáveis. No WS, você encontra um ambiente acolhedor, elegante e sofisticado,
+                                        perfeito para
+                                        momentos especiais, reuniões de negócios ou simplesmente para apreciar uma boa
+                                        culinária.</p>
+                                </div>
+                                <div class="about-image">
+                                    <img src="restaurante interior .jpg" alt="Interior do Restaurante WS">
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- SEÇÃO DE CONTATO -->
+                    <section id="contato" class="contact">
+                        <div class="container">
+                            <h2 class="section-title">Contato</h2>
+                            <div class="contact-content">
+                                <div class="contact-info">
+                                    <div class="contact-item">
+                                        <h3>📞 Telefone</h3>
+                                        <p><a href="tel:+244945213998">+244 945 213 998</a></p>
+                                    </div>
+                                    <div class="contact-item">
+                                        <h3>📧 Email</h3>
+                                        <p><a href="mailto: wchiveio@gmail.com"> wchiveio@gmail.com</a></p>
+                                    </div>
+                                    <div class="contact-item">
+                                        <h3>⏰ Horário de Funcionamento</h3>
+                                        <p>Terça a Quinta: 6h às 23hr</p>
+                                        <p>Sexta e Sábado: 6hr até 00h</p>
+                                        <p>Domingo: 12h às 22h</p>
+                                        <p><em>Fechado às segundas</em></p>
+                                    </div>
+                                    <div class="contact-item">
+                                        <h3>🌐 Redes Sociais</h3>
+                                        <div class="social-links">
+                                            <a href="https://www.instagram.com/wilson_ct1" class="social-link"
+                                                target="_blank" aria-label="Instagram"
+                                                style="text-decoration: none;">Instagram</a>
+                                            <a href="https://www.facebook.com/wilson.ice.224666" class="social-link"
+                                                target="_blank" aria-label="Facebook"
+                                                style="text-decoration: none;">Facebook</a>
+                                            <a href="https://wa.me/2444945213998" class="social-link" target="_blank"
+                                                aria-label="WhatsApp" style="text-decoration: none;">WhatsApp</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <form class="contact-form" action="#" method="POST">
+                                    <h3 class="sms">Envie-nos uma Mensagem</h3>
+                                    <div class="form-group">
+                                        <label for="name">Nome:</label>
+                                        <input type="text" id="name" name="name" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="phone">Telefone:</label>
+                                        <input type="tel" id="phone" name="phone">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="message">Mensagem:</label>
+                                        <textarea id="message" name="message" rows="5" required></textarea>
+                                    </div>
+                                    <button type="submit" class="btn-submit"><a
+                                            href="https://wa.me/5511999999999?text=Gostaria%20de%20pedir"
+                                            target="_blank" style="color: white; text-decoration: none;">Enviar
+                                            Mensagem</a></button>
+                                </form>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- SEÇÃO DE LOCALIZAÇÃO -->
+                    <section id="localizacao" class="location">
+                        <div class="container">
+                            <h2 class="section-title">Nossa Localização</h2>
+                            <div class="location-content">
+                                <div class="location-map">
+                                    <iframe
+                                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1171.8267570979735!2d13.216284004040421!3d-8.922313984585118!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1a51f50bd329863b%3A0x9f0285fdaa87f541!2sPra%C3%A7a%20da%20alegria!5e0!3m2!1spt-PT!2sao!4v1779046778862!5m2!1spt-PT!2sao"
+                                        width="751" height="460" style="border:0;" allowfullscreen="" loading="lazy"
+                                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                </div>
+                                <div class="location-info">
+                                    <h3>Visite-nos</h3>
+                                    <p><strong>Endereço:</strong> Talatona-Dangarreux</p>
+                                    <p><strong>NIF:</strong> 078600089</p>
+                                    <p><strong>Próximo a:</strong> Praça da alegria</p>
+                                    <p>Estacionamento próprio disponível para clientes</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Restaurante WS</h3>
+                    <p>Gastronomia Elegante e Moderna</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Links Rápidos</h3>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#cardapio">Cardápio</a></li>
+                        <li><a href="#sobre">Sobre-nós</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contato</h3>
+                    <p>Telefone: (+244) 945 213 998</p>
+                    <p>Telefone: (+244) 954 430 207</p>
+                    <p>Email: wchiveio@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Restaurante WS. Todos os direitos reservados.</p>
+                <p>Desenvolvido com elegância e tecnologia</p> Talatona
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
